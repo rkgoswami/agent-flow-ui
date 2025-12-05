@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fix for Next.js dev tools toast positioning */
+[data-nextjs-toast],
+[data-nextjs-toast="true"],
+.nextjs-toast {
+  display: none !important; /* Hide completely */
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
+}
+
+nextjs-portal {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #FFFFFF - White background */
+    --foreground: 213 100% 17%; /* #041E42 - Walmart Dark Navy */
+    --card: 0 0% 100%; /* #FFFFFF - White cards */
+    --card-foreground: 213 100% 17%; /* #041E42 - Dark Navy text */
+    --popover: 0 0% 100%; /* #FFFFFF */
+    --popover-foreground: 213 100% 17%; /* #041E42 */
+    --primary: 210 100% 43%; /* #0071DC - Walmart Blue */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF - White text on blue */
+    --secondary: 213 100% 17%; /* #041E42 - Walmart Dark Navy */
+    --secondary-foreground: 0 0% 100%; /* #FFFFFF */
+    --muted: 210 14% 96%; /* #F4F5F6 - Light gray for muted areas */
+    --muted-foreground: 213 30% 40%; /* Softer navy for muted text */
+    --accent: 210 100% 43%; /* #0071DC - Walmart Blue as accent */
+    --accent-foreground: 0 0% 100%; /* #FFFFFF */
+    --destructive: 0 84.2% 60.2%; /* Keep existing red for destructive actions */
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 20% 90%; /* Light border color */
+    --input: 210 20% 90%; /* Light input color */
+    --ring: 210 100% 43%; /* #0071DC - Walmart Blue for focus rings */
+    --chart-1: 210 100% 43%; /* #0071DC - Walmart Blue */
+    --chart-2: 213 100% 17%; /* #041E42 - Walmart Dark Navy */
+    --chart-3: 0 0% 85%; /* Light gray */
+    --chart-4: 210 80% 60%; /* Lighter blue */
+    --chart-5: 213 80% 40%; /* Lighter navy */
+    --radius: 0.5rem;
+    --sidebar-background: 213 100% 17%; /* #041E42 - Walmart Dark Navy */
+    --sidebar-foreground: 0 0% 100%; /* #FFFFFF - White text */
+    --sidebar-primary: 210 100% 43%; /* #0071DC - Walmart Blue */
+    --sidebar-primary-foreground: 0 0% 100%; /* #FFFFFF */
+    --sidebar-accent: 210 90% 50%; /* Slightly lighter blue */
+    --sidebar-accent-foreground: 0 0% 100%; /* #FFFFFF */
+    --sidebar-border: 213 70% 25%; /* Darker navy border */
+    --sidebar-ring: 210 100% 43%; /* #0071DC - Walmart Blue */
+  }
+
+  .dark {
+    --background: 213 100% 17%; /* #041E42 - Walmart Dark Navy background */
+    --foreground: 0 0% 100%; /* #FFFFFF - White text on dark */
+    --card: 213 90% 22%; /* Slightly lighter than background */
+    --card-foreground: 0 0% 100%; /* #FFFFFF */
+    --popover: 213 100% 17%; /* #041E42 */
+    --popover-foreground: 0 0% 100%; /* #FFFFFF */
+    --primary: 210 100% 43%; /* #0071DC - Walmart Blue */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF */
+    --secondary: 213 60% 25%; /* Lighter navy */
+    --secondary-foreground: 0 0% 100%; /* #FFFFFF */
+    --muted: 213 70% 25%; /* Muted dark navy */
+    --muted-foreground: 210 14% 85%; /* Light gray for muted text */
+    --accent: 210 100% 43%; /* #0071DC - Walmart Blue */
+    --accent-foreground: 0 0% 100%; /* #FFFFFF */
+    --destructive: 0 62.8% 30.6%; /* Keep existing */
+    --destructive-foreground: 0 0% 98%;
+    --border: 213 50% 30%; /* Dark navy border */
+    --input: 213 50% 30%; /* Dark navy input */
+    --ring: 190 100% 58%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 210 22% 18%;
+    --sidebar-foreground: 210 14% 96%;
+    --sidebar-primary: 190 100% 58%;
+    --sidebar-primary-foreground: 210 22% 28%;
+    --sidebar-accent: 210 22% 25%;
+    --sidebar-accent-foreground: 210 14% 96%;
+    --sidebar-border: 210 22% 25%;
+    --sidebar-ring: 190 100% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
